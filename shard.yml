@@ -1,0 +1,7 @@
+name: ara4405
+version: 1.0.0
+description: ARA 4405 Planner Literary Science Fiction reading agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
